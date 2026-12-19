@@ -19,6 +19,7 @@ electronmail-bin
 firefox
 iperf3
 jdownloader2
+mpv
 keepassxc
 mullvad-vpn
 pdftricks
